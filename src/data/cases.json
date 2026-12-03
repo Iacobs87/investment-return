@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "currency": "EUR",
+  "locale": "ro-RO",
+  "dataKind": "builtin",
+  "valuationDate": "2026-12-02",
+  "lastCompleteRentalMonth": "2026-11",
+  "privacy": "public_owner_approved",
+  "inflation": {
+    "method": "euro_area_HICP_estimated_uniform_growth",
+    "status": "unverified_prior_conversation_estimate",
+    "lastIndexMonth": "2026-10",
+    "notes": "Factors carried over from prior conversation; not independently validated. Not Romanian purchasing power."
+  },
+  "cases": [
+    {
+      "id": 1,
+      "type": "real_estate",
+      "label": "Apartament 2014",
+      "startDate": "2014-03-01",
+      "months": 153,
+      "initialCapital": 50000,
+      "purchasePrice": 40000,
+      "initialFitOut": 10000,
+      "monthlyRent": 300,
+      "occupancy": 1,
+      "additionalCosts": 2000,
+      "costTiming": "uniform_month_end_estimate",
+      "saleEstimate": 75000,
+      "inflationFactor": 1.3483,
+      "taxes": 0,
+      "fees": 0
+    },
+    {
+      "id": 2,
+      "type": "real_estate",
+      "label": "Apartament 2025",
+      "startDate": "2025-06-01",
+      "months": 18,
+      "initialCapital": 95000,
+      "purchasePrice": 95000,
+      "initialFitOut": 0,
+      "monthlyRent": 500,
+      "occupancy": 1,
+      "additionalCosts": 0,
+      "costTiming": "uniform_month_end_estimate",
+      "saleEstimate": 105000,
+      "inflationFactor": 1.045,
+      "taxes": 0,
+      "fees": 0
+    },
+    {
+      "id": 3,
+      "type": "etf_historical_alternative",
+      "label": "S&P 500 Acc 2014",
+      "startDate": "2014-03-01",
+      "months": 153,
+      "initialCapital": 50000,
+      "inflationFactor": 1.3483,
+      "ticker": "SXR8",
+      "isin": "IE00B5BMR087",
+      "accumulating": true,
+      "currencyHedged": false,
+      "entryPrice": 121.85,
+      "exitPrice": 735.82,
+      "entryPriceDate": "2014-02-28",
+      "exitPriceDate": "2026-12-01",
+      "priceStatus": "unverified_prior_conversation_estimate",
+      "taxes": 0,
+      "fees": 0
+    },
+    {
+      "id": 4,
+      "type": "etf_historical_alternative",
+      "label": "S&P 500 Acc 2025",
+      "startDate": "2025-06-01",
+      "months": 18,
+      "initialCapital": 95000,
+      "inflationFactor": 1.045,
+      "ticker": "SXR8",
+      "isin": "IE00B5BMR087",
+      "accumulating": true,
+      "currencyHedged": false,
+      "entryPrice": 549.28,
+      "exitPrice": 735.82,
+      "entryPriceDate": null,
+      "exitPriceDate": "2026-12-01",
+      "priceStatus": "unverified_prior_conversation_estimate",
+      "taxes": 0,
+      "fees": 0
+    },
+    {
+      "id": 5,
+      "type": "stocks_hypothetical",
+      "label": "Acțiuni 20% 2014",
+      "startDate": "2014-03-01",
+      "months": 153,
+      "initialCapital": 50000,
+      "inflationFactor": 1.3483,
+      "annualCagr": 0.2,
+      "taxes": 0,
+      "fees": 0
+    },
+    {
+      "id": 6,
+      "type": "stocks_hypothetical",
+      "label": "Acțiuni 20% 2025",
+      "startDate": "2025-06-01",
+      "months": 18,
+      "initialCapital": 95000,
+      "inflationFactor": 1.045,
+      "annualCagr": 0.2,
+      "taxes": 0,
+      "fees": 0
+    }
+  ],
+  "comparisonGroups": [
+    [
+      1,
+      3,
+      5
+    ],
+    [
+      2,
+      4,
+      6
+    ]
+  ],
+  "strategyGroups": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ]
+  ]
+}
